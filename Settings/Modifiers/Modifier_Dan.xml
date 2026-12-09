@@ -1,0 +1,552 @@
+<ModifierDefs><List>
+	<!-- ========== 鱼类效果 Modifier ========== -->
+
+<!-- 石蟹：护体真气 +5% -->
+<Modifier Name="Modifier_Fish_StoneCrab" Type="Normal">
+    <DisplayName>石蟹之甲</DisplayName>
+    <Desc>食用后护体真气强度提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/></Properties>
+</Modifier>
+
+<!-- 鲤鱼：恢复力 +10% -->
+<Modifier Name="Modifier_Fish_Ji" Type="Normal">
+    <DisplayName>鲤跃之息</DisplayName>
+    <Desc>食用后身体自然恢复力提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="RecoveryPower" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 冰蓝短鲷：灵气恢复 +15% -->
+<Modifier Name="Modifier_Fish_IceTilapia" Type="Normal">
+    <DisplayName>冰蓝之润</DisplayName>
+    <Desc>食用后灵气恢复速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="LingAbsorbSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 红头鳉：耐寒 -->
+<Modifier Name="Modifier_Fish_RedKillifish" Type="Normal">
+    <DisplayName>红头之温</DisplayName>
+    <Desc>食用后耐寒能力大幅提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-60"/><li Name="ToleranceTMin" AddV="-60"/></Properties>
+</Modifier>
+
+<!-- 蓝鳊：灵气上限 +100 -->
+<Modifier Name="Modifier_Fish_BlueBream" Type="Normal">
+    <DisplayName>蓝鳊之灵</DisplayName>
+    <Desc>食用后灵气上限提高100点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcLingMaxValue" BAddV="100"/></Properties>
+</Modifier>
+
+<!-- 高山鲽：护体真气 +3% -->
+<Modifier Name="Modifier_Fish_AlpineFlounder" Type="Normal">
+    <DisplayName>高山之固</DisplayName>
+    <Desc>食用后护体真气强度提高3%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ShieldConversionRateAddP" AddV="0.03"/></Properties>
+</Modifier>
+
+<!-- 黑山鲽：法宝威力 +6% -->
+<Modifier Name="Modifier_Fish_BlackFlounder" Type="Normal">
+    <DisplayName>黑山之锐</DisplayName>
+    <Desc>食用后法宝威力提高6%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_FabaoPowerAddP" AddP="0.06"/></Properties>
+</Modifier>
+
+<!-- 寒冰蟹：心境 +20 -->
+<Modifier Name="Modifier_Fish_ChillyCrab" Type="Normal">
+    <DisplayName>寒冰之心</DisplayName>
+    <Desc>食用后心境基础值提高20点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MindStateBaseValue" AddV="20"/></Properties>
+</Modifier>
+
+<!-- 雪湟鱼：寿元 +10 -->
+<Modifier Name="Modifier_Fish_SnowHuang" Type="Normal">
+    <DisplayName>雪湟之寿</DisplayName>
+    <Desc>食用后寿元上限提高10年。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MaxAge" AddV="10"/></Properties>
+</Modifier>
+
+<!-- 泥白灵鳉：采掘速度 +10% -->
+<Modifier Name="Modifier_Fish_MudKillifish" Type="Normal">
+    <DisplayName>泥白之勤</DisplayName>
+    <Desc>食用后采掘速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MiningSpeed" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 红鳍青鳅：感知 +15% -->
+<Modifier Name="Modifier_Fish_RedFinLoach" Type="Normal">
+    <DisplayName>红鳍之眼</DisplayName>
+    <Desc>食用后感知范围提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="VisionRadius" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 青头鱼：潜行 +3 -->
+<Modifier Name="Modifier_Fish_GreenHead" Type="Normal">
+    <DisplayName>青头之隐</DisplayName>
+    <Desc>食用后潜行值提高3点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_SneakValue" AddV="3"/></Properties>
+</Modifier>
+
+<!-- 鲫鱼：烹饪速度 +15% -->
+<Modifier Name="Modifier_Fish_Crucian" Type="Normal">
+    <DisplayName>鲫鱼之艺</DisplayName>
+    <Desc>食用后烹饪速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="CookingSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 鳊鱼：农耕速度 +10% -->
+<Modifier Name="Modifier_Fish_Bream" Type="Normal">
+    <DisplayName>鳊鱼之勤</DisplayName>
+    <Desc>食用后农耕速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="PlantWorkSpeed" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 蓝鳍炎鳝：灵气上限 +500，参悟 +5000 -->
+<Modifier Name="Modifier_Fish_BlueEel" Type="Normal">
+    <DisplayName>蓝鳍之灵</DisplayName>
+    <Desc>食用后灵气上限提高500点，并获得参悟5000。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcLingMaxValue" BAddV="500"/></Properties>
+</Modifier>
+
+<!-- 粉鳊：心境 +30 -->
+<Modifier Name="Modifier_Fish_PinkBream" Type="Normal">
+    <DisplayName>粉鳊之华</DisplayName>
+    <Desc>食用后心境基础值提高30点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MindStateBaseValue" AddV="30"/></Properties>
+</Modifier>
+
+<!-- 月光鱼：参悟 +3000（直接 Elixir TreeExp，无 Modifier） -->
+
+<!-- 粉红短鲷：学习速度 +8% -->
+<Modifier Name="Modifier_Fish_PinkTilapia" Type="Normal">
+    <DisplayName>粉红之慧</DisplayName>
+    <Desc>食用后学习速度提高8%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="IntelligenceSkillEXPConstant" AddP="0.08"/></Properties>
+</Modifier>
+
+<!-- 泥鳅：采掘速度 +20% -->
+<Modifier Name="Modifier_Fish_Loach" Type="Normal">
+    <DisplayName>泥鳅之勤</DisplayName>
+    <Desc>食用后采掘速度提高20%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MiningSpeed" AddP="0.2"/></Properties>
+</Modifier>
+
+<!-- 红吻白鲽：感知 +10% -->
+<Modifier Name="Modifier_Fish_RedLipFlounder" Type="Normal">
+    <DisplayName>红吻之眼</DisplayName>
+    <Desc>食用后感知范围提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="VisionRadius" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 玉髓长鱼：护体真气 +8% -->
+<Modifier Name="Modifier_Fish_JadeMarrow" Type="Normal">
+    <DisplayName>玉髓之固</DisplayName>
+    <Desc>食用后护体真气强度提高8%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ShieldConversionRateAddP" AddV="0.08"/></Properties>
+</Modifier>
+
+<!-- 粉鲤：魅力 +2成 -->
+<Modifier Name="Modifier_Fish_PinkCarp" Type="Normal">
+    <DisplayName>粉鲤之魅</DisplayName>
+    <Desc>食用后魅力提高2成。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <BaseFive>0,0,2,0,0</BaseFive>
+</Modifier>
+
+<!-- 邪灵鳉：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_EvilKillifish" Type="Normal">
+    <DisplayName>邪灵之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体，潜行降低。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 乌泥鳅：采掘速度 +15% -->
+<Modifier Name="Modifier_Fish_BlackLoach" Type="Normal">
+    <DisplayName>乌泥之勤</DisplayName>
+    <Desc>食用后采掘速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MiningSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 黑鱼：采掘速度 +15% -->
+<Modifier Name="Modifier_Fish_BlackFish" Type="Normal">
+    <DisplayName>黑鱼之力</DisplayName>
+    <Desc>食用后采掘速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MiningSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 蓝鲤：灵气恢复 +20% -->
+<Modifier Name="Modifier_Fish_BlueCarp" Type="Normal">
+    <DisplayName>蓝鲤之润</DisplayName>
+    <Desc>食用后灵气恢复速度提高20%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="LingAbsorbSpeed" AddP="0.2"/></Properties>
+</Modifier>
+
+<!-- 湟鱼：农耕速度 +15% -->
+<Modifier Name="Modifier_Fish_Huang" Type="Normal">
+    <DisplayName>湟鱼之勤</DisplayName>
+    <Desc>食用后农耕速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="PlantWorkSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 红头湟鱼：耐寒 -->
+<Modifier Name="Modifier_Fish_RedHuang" Type="Normal">
+    <DisplayName>红头之温</DisplayName>
+    <Desc>食用后耐寒能力提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-40"/><li Name="ToleranceTMin" AddV="-40"/></Properties>
+</Modifier>
+
+<!-- 白玉鳝：灵气恢复 +10% -->
+<Modifier Name="Modifier_Fish_WhiteEel" Type="Normal">
+    <DisplayName>白玉之润</DisplayName>
+    <Desc>食用后灵气恢复速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="LingAbsorbSpeed" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 虹鳟：耐寒 -->
+<Modifier Name="Modifier_Fish_RainbowTrout" Type="Normal">
+    <DisplayName>虹鳟之温</DisplayName>
+    <Desc>食用后耐寒能力大幅提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-50"/><li Name="ToleranceTMin" AddV="-50"/></Properties>
+</Modifier>
+
+<!-- 玉灵鳉：灵气恢复 +10% -->
+<Modifier Name="Modifier_Fish_JadeKillifish" Type="Normal">
+    <DisplayName>玉灵之润</DisplayName>
+    <Desc>食用后灵气恢复速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="LingAbsorbSpeed" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 玉蟹：心境 +50 -->
+<Modifier Name="Modifier_Fish_JadeCrab" Type="Normal">
+    <DisplayName>玉蟹之心</DisplayName>
+    <Desc>食用后心境基础值提高50点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MindStateBaseValue" AddV="50"/></Properties>
+</Modifier>
+
+<!-- 孔雀鳊：心境 +30 -->
+<Modifier Name="Modifier_Fish_Peacock" Type="Normal">
+    <DisplayName>孔雀之华</DisplayName>
+    <Desc>食用后心境基础值提高30点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MindStateBaseValue" AddV="30"/></Properties>
+</Modifier>
+
+<!-- 淡梅鳅：饮气恢复 +0.3 -->
+<Modifier Name="Modifier_Fish_PlumLoach" Type="Normal">
+    <DisplayName>梅鳅之养</DisplayName>
+    <Desc>食用后饮气辟谷能力提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NutritionWaterAutoRecover" AddV="0.3"/></Properties>
+</Modifier>
+
+<!-- 闪灵仙鳝：灵气上限 +500 -->
+<Modifier Name="Modifier_Fish_FlashEel" Type="Normal">
+    <DisplayName>仙鳝之灵</DisplayName>
+    <Desc>食用后灵气上限提高500点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcLingMaxValue" BAddV="500"/></Properties>
+</Modifier>
+
+<!-- 邪鲤：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_EvilCarp" Type="Normal">
+    <DisplayName>邪鲤之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 乌瞳鱼：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_DarkEye" Type="Normal">
+    <DisplayName>乌瞳之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 赤鳊：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_RedBream" Type="Normal">
+    <DisplayName>赤鳊之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 恶纹鲽：护体真气 +8% -->
+<Modifier Name="Modifier_Fish_EvilFlounder" Type="Normal">
+    <DisplayName>恶纹之固</DisplayName>
+    <Desc>食用后护体真气强度提高8%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ShieldConversionRateAddP" AddV="0.08"/></Properties>
+</Modifier>
+
+<!-- 火岩蟹：耐寒 -->
+<Modifier Name="Modifier_Fish_FireCrab" Type="Normal">
+    <DisplayName>火岩之温</DisplayName>
+    <Desc>食用后耐寒能力大幅提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-60"/><li Name="ToleranceTMin" AddV="-60"/></Properties>
+</Modifier>
+
+<!-- 红鲑：耐寒 -->
+<Modifier Name="Modifier_Fish_RedSalmon" Type="Normal">
+    <DisplayName>红鲑之温</DisplayName>
+    <Desc>食用后耐寒能力提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-30"/><li Name="ToleranceTMin" AddV="-30"/></Properties>
+</Modifier>
+
+<!-- 金黄短鲷：修炼速度 +10% -->
+<Modifier Name="Modifier_Fish_GoldTilapia" Type="Normal">
+    <DisplayName>金黄之速</DisplayName>
+    <Desc>食用后修炼速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 棕鲽：护体真气 +4% -->
+<Modifier Name="Modifier_Fish_BrownFlounder" Type="Normal">
+    <DisplayName>棕鲽之固</DisplayName>
+    <Desc>食用后护体真气强度提高4%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ShieldConversionRateAddP" AddV="0.04"/></Properties>
+</Modifier>
+
+<!-- 深岩火鳅：耐寒 -->
+<Modifier Name="Modifier_Fish_DeepFireLoach" Type="Normal">
+    <DisplayName>深岩之温</DisplayName>
+    <Desc>食用后耐寒能力大幅提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-60"/><li Name="ToleranceTMin" AddV="-60"/></Properties>
+</Modifier>
+
+<!-- 沙鳅：移动速度 +10% -->
+<Modifier Name="Modifier_Fish_SandLoach" Type="Normal">
+    <DisplayName>沙鳅之捷</DisplayName>
+    <Desc>食用后移动速度提高10%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MoveSpeed" AddP="0.1"/></Properties>
+</Modifier>
+
+<!-- 厚吻鳉：学习速度 +5% -->
+<Modifier Name="Modifier_Fish_ThickLip" Type="Normal">
+    <DisplayName>厚吻之慧</DisplayName>
+    <Desc>食用后学习速度提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="IntelligenceSkillEXPConstant" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 乌鳉：潜行 +5 -->
+<Modifier Name="Modifier_Fish_BlackKillifish" Type="Normal">
+    <DisplayName>乌鳉之隐</DisplayName>
+    <Desc>食用后潜行值提高5点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_SneakValue" AddV="5"/></Properties>
+</Modifier>
+
+<!-- 火纹灵鳉：修炼速度 +20% -->
+<Modifier Name="Modifier_Fish_FireKillifish" Type="Normal">
+    <DisplayName>火纹之速</DisplayName>
+    <Desc>食用后修炼速度提高20%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.2"/></Properties>
+</Modifier>
+
+<!-- 黑瞳红鲽：感知 +15% -->
+<Modifier Name="Modifier_Fish_BlackEyeFlounder" Type="Normal">
+    <DisplayName>黑瞳之眼</DisplayName>
+    <Desc>食用后感知范围提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="VisionRadius" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 蓝鳍鲽：移动速度 +15% -->
+<Modifier Name="Modifier_Fish_BlueFinFlounder" Type="Normal">
+    <DisplayName>蓝鳍之捷</DisplayName>
+    <Desc>食用后移动速度提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MoveSpeed" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 海鳗：恢复力 +15% -->
+<Modifier Name="Modifier_Fish_SeaEel" Type="Normal">
+    <DisplayName>海鳗之息</DisplayName>
+    <Desc>食用后身体自然恢复力提高15%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="RecoveryPower" AddP="0.15"/></Properties>
+</Modifier>
+
+<!-- 斑点鳗：耐寒 -->
+<Modifier Name="Modifier_Fish_SpottedEel" Type="Normal">
+    <DisplayName>斑点之温</DisplayName>
+    <Desc>食用后耐寒能力提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-40"/><li Name="ToleranceTMin" AddV="-40"/></Properties>
+</Modifier>
+
+<!-- 河虾：全局效率 +5% -->
+<Modifier Name="Modifier_Fish_RiverShrimp" Type="Normal">
+    <DisplayName>河虾之勤</DisplayName>
+    <Desc>食用后全局工作效率提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="GlobalEfficiency" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 海虾：恢复力 +5% -->
+<Modifier Name="Modifier_Fish_SeaShrimp" Type="Normal">
+    <DisplayName>海虾之息</DisplayName>
+    <Desc>食用后身体自然恢复力提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="RecoveryPower" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 紫虾：阵法负荷 +1 -->
+<Modifier Name="Modifier_Fish_PurpleShrimp" Type="Normal">
+    <DisplayName>紫虾之阵</DisplayName>
+    <Desc>食用后阵法负荷能力提高1点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcFight_ZhenEnginePower" AddV="1"/></Properties>
+</Modifier>
+
+<!-- 赤虾：耐寒 -->
+<Modifier Name="Modifier_Fish_RedShrimp" Type="Normal">
+    <DisplayName>赤虾之温</DisplayName>
+    <Desc>食用后耐寒能力提高。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="ComfyTMin" AddV="-30"/><li Name="ToleranceTMin" AddV="-30"/></Properties>
+</Modifier>
+
+<!-- 沙虾：采掘 +5% -->
+<Modifier Name="Modifier_Fish_SandShrimp" Type="Normal">
+    <DisplayName>沙虾之勤</DisplayName>
+    <Desc>食用后采掘速度提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MiningSpeed" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 毛虾：全局效率 +3% -->
+<Modifier Name="Modifier_Fish_HairShrimp" Type="Normal">
+    <DisplayName>毛虾之勤</DisplayName>
+    <Desc>食用后全局工作效率提高3%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="GlobalEfficiency" AddP="0.03"/></Properties>
+</Modifier>
+
+<!-- 青纹虾：农耕 +5% -->
+<Modifier Name="Modifier_Fish_GreenShrimp" Type="Normal">
+    <DisplayName>青纹之勤</DisplayName>
+    <Desc>食用后农耕速度提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="PlantWorkSpeed" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 黄斑虾：烹饪 +5% -->
+<Modifier Name="Modifier_Fish_YellowShrimp" Type="Normal">
+    <DisplayName>黄斑之艺</DisplayName>
+    <Desc>食用后烹饪速度提高5%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="CookingSpeed" AddP="0.05"/></Properties>
+</Modifier>
+
+<!-- 血虾：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_BloodShrimp" Type="Normal">
+    <DisplayName>血虾之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 山血虾：修炼速度 +50%，潜行 -2 -->
+<Modifier Name="Modifier_Fish_MountainBloodShrimp" Type="Normal">
+    <DisplayName>山血之息</DisplayName>
+    <Desc>食用后修炼速度大幅提高，但煞气入体。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+        <li Name="NpcFight_SneakValue" AddV="-2"/>
+    </Properties>
+</Modifier>
+
+<!-- 荧光虾：灵气上限 +150 -->
+<Modifier Name="Modifier_Fish_GlowShrimp" Type="Normal">
+    <DisplayName>荧光之灵</DisplayName>
+    <Desc>食用后灵气上限提高150点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcLingMaxValue" BAddV="150"/></Properties>
+</Modifier>
+
+<!-- 桃花虾：心境 +20 -->
+<Modifier Name="Modifier_Fish_PeachShrimp" Type="Normal">
+    <DisplayName>桃花之心</DisplayName>
+    <Desc>食用后心境基础值提高20点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="MindStateBaseValue" AddV="20"/></Properties>
+</Modifier>
+
+<!-- 云鳝：历练飞行 +2 -->
+<Modifier Name="Modifier_Fish_SkySnake" Type="Normal">
+    <DisplayName>云鳝之翼</DisplayName>
+    <Desc>食用后历练飞行速度提高2点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="WorldMapFlySpeedAddP" AddV="2"/></Properties>
+</Modifier>
+
+<!-- 夜鲤：修炼速度 +30% -->
+<Modifier Name="Modifier_Fish_NightCarp" Type="Normal">
+    <DisplayName>夜鲤之影</DisplayName>
+    <Desc>食用后修炼速度提高30%。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.3"/></Properties>
+</Modifier>
+
+<!-- 金螯：灵气上限 +200 -->
+<Modifier Name="Modifier_Fish_GoldCrab" Type="Normal">
+    <DisplayName>金螯之灵</DisplayName>
+    <Desc>食用后灵气上限提高200点。</Desc>
+    <MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display>
+    <Properties><li Name="NpcLingMaxValue" BAddV="200"/></Properties>
+</Modifier>
+
+</List></ModifierDefs>

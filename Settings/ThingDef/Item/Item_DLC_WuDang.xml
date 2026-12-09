@@ -1,0 +1,174 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="Fish_SkySnake" Parent="MeatBase">
+    <ThingName>云鳝</ThingName>
+    <Desc>在云海中特有的鳝鱼。肉质轻盈，好似空气一般，其实是因为其体内充满灵气。\n食用效果：历练飞行速度提高2点。</Desc>
+    <TexPath>res\Sprs\object_xiongmaoDLC\object_yuD12</TexPath>
+    <MaxStack>500</MaxStack>
+    <MaxHitPoints>300</MaxHitPoints>
+    <TexScale>0.5</TexScale>
+    <Flammability>
+        <Flammability>0.1</Flammability>
+        <FlameSpawnThingDef></FlameSpawnThingDef>
+        <FlameSpawnChance>0</FlameSpawnChance>
+        <BurningPoint>0</BurningPoint>
+    </Flammability>
+    <Color>#4169E1FF</Color>
+    <Tags>
+        <Tag Name="FishFish"/>
+    </Tags>
+    <Item label="Meat">
+        <Fish>
+            <BaseWeight>0.5</BaseWeight>
+            <LevelAmp>0</LevelAmp>
+            <Weight>3</Weight>
+            <Season>None</Season>
+            <RodElement>None</RodElement>
+            <NeedWeather></NeedWeather>
+            <WaterName>
+                <li>DepthWater</li>
+                <li>DepthDepthWater</li>
+                <li>ShallowWater</li>
+                <li>YunHai</li>
+            </WaterName>
+            <MapName>
+                <li>Place_WuDang_Taizipo</li>
+                <li>Place_WuDang_NanYanGong</li>
+                <li>Place_WuDang_JinDing</li>
+            </MapName>
+         </Fish>
+         <Elixir>
+            <Ling>500</Ling>
+            <Modifier>Modifier_Fish_SkySnake</Modifier>
+            <Fesistance>0.5</Fesistance>
+         </Elixir>
+         <NotRandom>1</NotRandom>
+         <PhysicalLables>
+            <li>Light1</li>
+            <li>LowDensity1</li>
+            <li>Blunt</li>
+        </PhysicalLables>
+        <Food>
+            <EatDirectable>0</EatDirectable>
+            <Nutrition>30</Nutrition>
+            <FunAddion>5</FunAddion>
+        </Food>
+        <Rot>
+            <RotSpeed>0.003</RotSpeed>
+            <TempMin>0</TempMin>
+            <LingMax>0</LingMax>
+        </Rot>
+        <NotRandom>1</NotRandom>
+        <Prices>
+            <TalkType>3</TalkType>
+            <BaseCount>25</BaseCount>
+            <li PriceTag="School">
+                <BuyPrice Value="5"/>
+                <SalePrice Value="0" />
+            </li>
+            <li PriceTag="Trade">
+                <BuyPrice Value="10" />
+                <SalePrice Value="0" />
+            </li>
+            <li PriceTag="Auction">
+                <BuyPrice Value="100" />
+                <SalePrice Value="0" />
+            </li>
+        </Prices>
+        <FabaoSuffix>糜,鱼,刺</FabaoSuffix>
+    </Item>
+    <Rate>3</Rate>
+    <Beauty>10</Beauty>
+    <ElementKind>Tu</ElementKind>
+    <IllustratedHandLabel>Fish</IllustratedHandLabel>
+</ThingDef>
+	
+	<ThingDef Type="Item" Name="Fish_SkyFish" Parent="Fish_SkySnake">
+    <ThingName>夜鲤</ThingName>
+    <Desc>在云里生活的鲤鱼，只有晚上才会出没。\n食用效果：修炼速度提高30%。</Desc>
+    <TexPath>res\Sprs\object_xiongmaoDLC\object_yuB08</TexPath>
+    <Color>#483D8BC6</Color>
+    <Item label="Meat">
+        <Fish>
+            <BaseWeight>5</BaseWeight>
+            <LevelAmp>0.1</LevelAmp>
+            <Weight>1.5</Weight>
+            <Season>None</Season>
+            <RodElement>None</RodElement>
+            <NeedWeather></NeedWeather>
+            <FishTimes>
+                <li>19-24</li>
+                <li>0-5</li>
+            </FishTimes>
+            <WaterName>
+                <li>DepthWater</li>
+                <li>DepthDepthWater</li>
+                <li>ShallowWater</li>
+                <li>YunHai</li>
+            </WaterName>
+            <MapName>
+                <li>Place_WuDang_Taizipo</li>
+                <li>Place_WuDang_NanYanGong</li>
+                <li>Place_WuDang_JinDing</li>
+            </MapName>
+         </Fish>
+         <Elixir>
+            <Ling>1000</Ling>
+            <Modifier>Modifier_Fish_NightCarp</Modifier>
+            <Fesistance>0.5</Fesistance>
+         </Elixir>
+         <NotRandom>1</NotRandom>
+         <PhysicalLables>
+            <li>Hard1</li>
+            <li>LowDensity1</li>
+            <li>Blunt</li>
+        </PhysicalLables>
+    </Item>
+    <ElementKind>None</ElementKind>
+    <Rate>6</Rate>
+    <Beauty>10</Beauty>
+</ThingDef>
+	
+<ThingDef Type="Item" Name="Fish_SkyCrab" Parent="Fish_SkySnake">
+    <ThingName>金螯</ThingName>
+    <Desc>在云海生活的螃蟹，其身体坚硬无比，据说它们以云中的闪电为食。\n食用效果：灵气上限提高200点。</Desc>
+    <TexPath>res\Sprs\object_xiongmaoDLC\object_pangxie03</TexPath>
+    <Color>#FFD700FF</Color>
+    <Item label="Meat">
+        <Fish>
+            <BaseWeight>10</BaseWeight>
+            <LevelAmp>0.1</LevelAmp>
+            <Weight>0.1</Weight>
+            <RodElement>Jin</RodElement>
+            <Season>Summer</Season>
+            <NeedWeather></NeedWeather>
+            <WaterName>
+                <li>DepthWater</li>
+                <li>DepthDepthWater</li>
+                <li>ShallowWater</li>
+                <li>YunHai</li>
+            </WaterName>
+            <MapName>
+                <li>Place_WuDang_Taizipo</li>
+                <li>Place_WuDang_NanYanGong</li>
+                <li>Place_WuDang_JinDing</li>
+            </MapName>
+            <Precious>1</Precious>
+         </Fish>
+         <Elixir>
+            <Ling>10000</Ling>
+            <Modifier>Modifier_Fish_GoldCrab</Modifier>
+            <Fesistance>0.5</Fesistance>
+         </Elixir>
+         <NotRandom>1</NotRandom>
+         <PhysicalLables>
+            <li>Hard2</li>
+            <li>LowDensity1</li>
+            <li>Blunt</li>
+        </PhysicalLables>
+    </Item>
+    <Rate>9</Rate>
+    <Beauty>15</Beauty>
+    <ElementKind>Jin</ElementKind>
+</ThingDef>
+	
+</List></ThingDefs>
